@@ -1,11 +1,11 @@
-### Pillars
+### **Pillars**
 Timely Manor is built upon three core pillars which define the structure of our game and the experience for our players. Firstly, we want players to feel an intrinsic need to explore their surroundings, a feeling we created through our richly detailed setting full of intriguing information. Our second pillar, environmental storytelling, feeds into our first pillar by rewarding their explorative nature with a thrilling story that slowly unfurls as the player searches the environment for hidden details. Our final pillar is the puzzles, where we challenge the players ability to piece their clues together to successfully advance the story and unlock more of the manor.
 
 
 ***
 
 
-**Intrinsic Exploration**
+## **Intrinsic Exploration**
 The exploration elements in Timely Manor is what the players will spend the majority of their time interacting with, as such, it's essential that the player is motivated to explore the manor from their own desires. We have taken steps to ensure that exploration feels second nature to the player through partial non-linearity.
 
 Although the greater structure of Timely Manor is linear, the structure is rather open as the player is given multiple rooms to explore at a time. This allows the player to carve their own unique path through each chapter of the game by collecting information in their own unique order. We plan on introducing the exploration mechanics through our limited first room, the murder scene. 
