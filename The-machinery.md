@@ -4,6 +4,11 @@ Timely Manor is built upon three core pillars which define the structure of our 
 
 
 
+
+
+
+
+
 **Intrinsic Exploration**
 
 
